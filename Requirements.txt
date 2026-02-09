@@ -1,0 +1,6 @@
+pip install python-docx
+pip install PyPDF2
+pip install langchain
+pip install -U langchain-text-splitters
+pip install -U sentence-transformers
+pip install install utils
